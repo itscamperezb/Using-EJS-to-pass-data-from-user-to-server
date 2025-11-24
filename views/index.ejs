@@ -8,6 +8,15 @@
   </head>
 
   <body style="background-color: aqua">
+    <h1>Veamons si eres cacorro o no</h1>
+    <!-- el locals. se usa porque la variable number of letters está siendo declarada en el endpoint "/submit" -->
+    <% if(locals.numLetters ){%>
+    <h1>Tu nombre tiene <%=numLetters %></h1>
+    <% if(numLetters>10){%>
+    <h2>Felicidades no eres gay</h2>
+    <%}else{%>
+    <h2>joa mani, saliste cacorro</h2>
+    <%}%> <%}%>
     <form action="/submit" method="POST">
       <input type="text" name="firstName" placeholder="First Name" />
       <input type="text" name="lastName" placeholder="Last Name" />
